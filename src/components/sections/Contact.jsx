@@ -115,8 +115,8 @@ export default function Contact() {
           </div>
 
           <p className="contact-sub rv">
-            Open to full-time roles, freelance, and collaboration. If you have
-            something exciting to build, I'd love to hear about it.
+            Open to collaboration and interesting conversations about business
+            systems, backend engineering and web development.
           </p>
 
           <div className="c-links rv">

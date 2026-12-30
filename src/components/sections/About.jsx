@@ -15,14 +15,15 @@ export default function About() {
           </p>
 
           <p className="about-p rv">
-            I'm a <strong>Software Engineer</strong> with 2.5+ years of experience building
-            scalable backend systems, real-time applications, and algorithmic trading platforms.
+            I'm a <strong>Business Systems Associate</strong> with 3+ years of experience
+            designing, developing and supporting business applications and scalable web services.
           </p>
 
           <p className="about-p rv">
-            At <strong>Ariston Capital Services</strong>, I design low-latency trading algorithms
-            in C# — reducing latency by 60% and enabling quantitative strategies that demand
-            microsecond execution.
+            At <strong>Hinduja Global Solutions (HGS) | General Mills India</strong>, I build
+            backend workflow logic, data-driven interfaces and integrations across connected
+            enterprise systems. Previously at <strong>Ariston Capital Services</strong>, I designed
+            low-latency trading algorithms in C#, reducing execution latency by 60%.
           </p>
 
           <p className="about-p rv">

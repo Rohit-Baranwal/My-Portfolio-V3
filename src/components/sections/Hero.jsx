@@ -128,7 +128,7 @@ export default function Hero() {
         {/* Left column */}
         <div>
           <div className="hero-eyebrow hero-enter" ref={r(0)}>
-            <span />Software Engineer · Mumbai, India
+            <span />Business Systems Associate · Mumbai, India
           </div>
 
           <h1 className="hero-h1 hero-enter" ref={r(1)}>
@@ -141,9 +141,9 @@ export default function Hero() {
           </div>
 
           <p className="hero-desc hero-enter" ref={r(3)}>
-            Building <strong>high-performance backend systems</strong> and{" "}
-            <strong>algorithmic trading engines</strong> with C#, ASP.NET Core,
-            and modern web technologies. 2.5+ years crafting solutions that matter.
+            Building <strong>business applications</strong>,{" "}
+            <strong>workflow automation</strong> and scalable web services with
+            C#/.NET, SQL Server and GraphQL. 3+ years crafting solutions that matter.
           </p>
 
           <div className="hero-btns hero-enter" ref={r(4)}>
