@@ -4,15 +4,15 @@
 export const NAV_SECTIONS = ["about", "skills", "experience", "projects", "contact"];
 
 export const TYPEWRITER_PHRASES = [
-  "Building high-performance backend systems",
-  "Designing algorithmic trading engines",
-  "Crafting real-time web applications",
+  "Building business applications and workflow automation",
+  "Designing scalable web services with C#/.NET",
+  "Integrating enterprise systems with GraphQL and Hasura",
   "Optimizing SQL Server performance",
-  "Creating scalable REST APIs with C#",
+  "Crafting data-driven interfaces and REST APIs",
 ];
 
 export const METRICS = [
-  { val: 2.5,  suf: "+", dec: 1, lbl: "Years Exp."  },
+  { val: 3,    suf: "+", dec: 0, lbl: "Years Exp."  },
   { val: 60,   suf: "%", dec: 0, lbl: "Latency Cut" },
   { val: 40,   suf: "%", dec: 0, lbl: "SEO Boost"   },
   { val: 8.48, suf: "",  dec: 2, lbl: "CGPA"         },
@@ -41,17 +41,17 @@ export const SKILLS = [
   {
     icon: "🔧",
     title: "Frameworks",
-    chips: ["ASP.NET Core MVC", "Entity Framework", "ReactJS", "WinForms", "Socket.IO", "REST APIs"],
+    chips: ["ASP.NET Core MVC", "Entity Framework", "ReactJS", "GraphQL", "REST APIs", "Microservices", "RabbitMQ", "WinForms"],
     bars: [
       { label: "ASP.NET Core", pct: 88 },
       { label: "ReactJS",      pct: 78 },
-      { label: "Socket.IO",    pct: 70 },
+      { label: "GraphQL",      pct: 70 },
     ],
   },
   {
     icon: "🗄️",
     title: "Data & DevOps",
-    chips: ["MS SQL Server", "MongoDB", "Git / GitHub", "SVN", "EF Core Migrations"],
+    chips: ["MS SQL Server", "MongoDB", "Hasura", "GCP", "DataTables.net", "Zustand", "Git / GitHub", "SVN"],
     bars: [
       { label: "MS SQL Server", pct: 85 },
       { label: "MongoDB",       pct: 72 },
@@ -102,6 +102,11 @@ export const CONTACT_LINKS = [
   { icon: "📱", lbl: "Phone",    val: "+91 90762 65887",                  href: "tel:+919076265887",                        external: false },
   { icon: "💼", lbl: "LinkedIn", val: "linkedin.com/in/rohitbaranwal7",   href: "https://linkedin.com/in/rohitbaranwal7",   external: true  },
   { icon: "🐙", lbl: "GitHub",   val: "github.com/Rohit-Baranwal",        href: "https://github.com/Rohit-Baranwal",        external: true  },
+];
+
+export const EXP_TAGS_CURRENT = [
+  "C#/.NET", "JavaScript", "SQL Server", "Hasura", "GraphQL",
+  "GCP", "DataTables.net", "Zustand", "Workflow Automation",
 ];
 
 export const EXP_TAGS = [

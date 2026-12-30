@@ -63,7 +63,7 @@ export default function Nav({ activeSection }) {
             closeDrawer();
           }}
         >
-          Hire Me ✦
+          Contact Me ✦
         </button>
       </div>
 
@@ -85,7 +85,7 @@ export default function Nav({ activeSection }) {
           ))}
         </ul>
 
-        <a href="mailto:rohit_baranwal@outlook.com" className="nav-cta">Hire Me</a>
+        <a href="mailto:rohit_baranwal@outlook.com" className="nav-cta">Contact Me</a>
 
         <button
           className={`ham${drawerOpen ? " open" : ""}`}
