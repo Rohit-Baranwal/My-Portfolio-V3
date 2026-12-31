@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rohit-baranwal-v3.netlify.app/sitemap.xml
