@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rohit-baranwal-v3.netlify.app/sitemap.xml
+Sitemap: https://rohit-baranwal.netlify.app/sitemap.xml
