@@ -547,6 +547,11 @@ footer {
   footer { padding: 32px 40px; }
 }
 @media(max-width:1023px) {
+  /* Hero content must never depend on the JS entrance timer on mobile:
+     iOS Safari can throttle it and leave the hero blank. Show it outright. */
+  .hero-enter { opacity: 1; transform: none; transition: none; }
+  /* Cheaper background effects on mobile GPUs */
+  .neb { filter: blur(60px); }
   nav { padding: 15px 28px; }
   .nav-links,.nav-cta { display: none; }
   .ham { display: flex; }

@@ -104,10 +104,17 @@ export default function Hero() {
 
   // Staggered entrance animation (iOS Safari safe — JS-driven)
   useEffect(() => {
-    els.current.forEach((el, i) => {
-      if (!el) return;
-      setTimeout(() => el.classList.add("show"), 80 + i * 110);
-    });
+    const timers = els.current.map((el, i) =>
+      el ? setTimeout(() => el.classList.add("show"), 80 + i * 110) : null
+    );
+    // Failsafe: never leave the hero invisible if timers are throttled
+    const failsafe = setTimeout(() => {
+      els.current.forEach((el) => el?.classList.add("show"));
+    }, 1200);
+    return () => {
+      timers.forEach((t) => t && clearTimeout(t));
+      clearTimeout(failsafe);
+    };
   }, []);
 
   const r = (i) => (node) => { els.current[i] = node; };
