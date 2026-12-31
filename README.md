@@ -4,7 +4,7 @@ Personal portfolio for **Rohit Baranwal**, a Mumbai-based Business Systems
 Associate at Hinduja Global Solutions (HGS) | General Mills India, specialising
 in C#/.NET, SQL Server, GraphQL/Hasura and workflow automation.
 
-**Live site:** [rohit-baranwal-v3.netlify.app](https://rohit-baranwal-v3.netlify.app/)
+**Live site:** [rohit-baranwal.netlify.app](https://rohit-baranwal.netlify.app/)
 
 ![Rohit Baranwal — Business Systems Associate](public/og-image.png)
 
